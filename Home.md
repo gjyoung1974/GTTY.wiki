@@ -20,6 +20,7 @@ gtty is an amateur radio RTTY terminal for the Linux and macOS desktop. It decod
 | Keep separate setups for contests, rigs or portable | [Configurations](Configurations) |
 | Use DX cluster spots | [DX cluster band map](DX-cluster-band-map) |
 | Connect GridTracker, CQRLOG, TLF and friends | [Integrations](Integrations) |
+| Contest with the TLF logger | [Using gtty with TLF](Integrations#using-gtty-with-tlf) |
 | Decode recordings or test from a terminal | [gtty-cli](gtty-cli) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
 | Look up a shortcut, a file path or a default | [Reference](Reference) |
