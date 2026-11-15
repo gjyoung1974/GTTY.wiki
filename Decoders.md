@@ -60,9 +60,11 @@ During the first second of a new signal only one engine may have an opinion, so 
 
 The Skimmer runs a decoder every 50 Hz (configurable from 20 to 200 Hz) across the whole waterfall range, so every RTTY signal in the receiver passband is decoded at once. Turn it on with **Skimmer** in the menu or under *Preferences → Decoders*. It uses CPU in proportion to the passband width and the channel step.
 
-Stations appear in the **Skimmer** page of the sidebar, sorted by frequency, with the RF frequency computed from the dial and the sideband, the callsign found in the text (or **?** until one has been seen), the age of the last decode and the last few characters received. Rows are colored from the logbook: a new callsign in the accent color, a dupe on this band dimmed.
+Stations appear in the **Skimmer** page of the sidebar, sorted by frequency, with the RF frequency they were heard on (it stays put when you QSY), the callsign found in the text (or **?** until one has been seen), the age of the last decode and the last few characters received. Rows are colored from the logbook: a new callsign in the accent color, a dupe on this band dimmed.
 
-**Click a row** to move the decoders to that signal and put the callsign in the Call field. Entries disappear 90 seconds after the station was last heard.
+**Click a row** to move the decoders to that signal and put the callsign in the Call field; for a station no longer in the receiver's audio after a QSY, the rig is retuned onto it. Entries disappear 90 seconds after the station was last heard.
+
+Tick **CQ only** above the list to show only the stations calling CQ, with the runner's callsign, and not the stations answering them on the same frequency. A station stays in the list while it works the callers it got, until another station is heard calling CQ on that frequency.
 
 ### Callsigns on the waterfall
 
@@ -70,7 +72,7 @@ As in WSJT-X Improved and FT8CN, each station the Skimmer identifies is labelled
 
 | Label | Meaning |
 |---|---|
-| Green | Calling CQ or TEST |
+| Green | Calling CQ or TEST (the station calling, not one answering it) |
 | Red | Your callsign is in what it sent |
 | Grey | A dupe on this band in the logbook |
 | Dark | Anything else |
@@ -94,8 +96,8 @@ Some radios print what their own RTTY decoder reads as plain text on a serial po
 
 On the radio:
 
-- **Icom IC-7610, IC-9700:** the USB cable carries two serial ports. Set *USB (B) Function* to **RTTY Decode** and note the *Decode Baud Rate*. The first port stays free for CI-V.
-- **Icom IC-7300:** there is one serial port, which carries either CI-V or the decoder (*USB Serial Function*). With the decoder on it, rig control needs the CI-V jack.
+- **Icom IC-7610, IC-9700, IC-7300MKII:** the USB cable carries two serial ports. Set *USB (B) Function* to **RTTY Decode** and note the *Decode Baud Rate*. The first port (A) stays free for CI-V.
+- **Icom IC-7300 (the original):** there is one serial port, which carries either CI-V or the decoder (*USB Serial Function*). With the decoder on it, rig control needs the rear CI-V (REMOTE) jack and a CI-V interface, or no rig control at all; the Radio pane works either way.
 - The radio's RTTY decoder must be running (the DECODE screen), in RTTY mode.
 
 The port may be the one whose DTR or RTS line keys FSK or PTT: gtty reads it and keys it at the same time. It cannot be the port used for **UART** FSK, nor the rig control port.
