@@ -18,7 +18,7 @@ gtty runs on Linux with a GTK4 desktop and on macOS (Apple silicon and Intel). O
 
 ## AppImage
 
-1. Download `gtty-x86_64.AppImage` or `gtty-aarch64.AppImage` from the releases page.
+1. Download `gtty-x86_64.AppImage`, `gtty-aarch64.AppImage` or `gtty-riscv64.AppImage` (RISC-V 64-bit) from the releases page.
 2. Make it executable and run it:
 
    ```
