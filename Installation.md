@@ -26,7 +26,7 @@ gtty runs on Linux with a GTK4 desktop and on macOS (Apple silicon and Intel). O
    ./gtty-*.AppImage
    ```
 
-The AppImage bundles GTK4, libadwaita and Hamlib 4.6.2, so it works on distributions with older libraries and knows about recently added rigs.
+The AppImage bundles GTK4, libadwaita and Hamlib 4.7.2, so it works on distributions with older libraries and knows about recently added rigs.
 
 ## macOS disk image
 
